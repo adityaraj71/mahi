@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday ✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background balloons -->
+  <div id="balloonLayer"></div>
+
+  <!-- Particle Canvas (for crackers / sparkles) -->
+  <canvas id="sparkCanvas"></canvas>
+
+  <!-- MAIN SECTION -->
+  <section class="hero">
+    <h1 class="title">HAPPY BIRTHDAY MAHI🎉</h1>
+    <p class="subtitle">Click the photo to begin your surprise</p>
+
+    <div class="photo-box" id="photoBox">
+     <img src="yz.jpg">
+      <img src="g0.jpeg">
+      <img src="g1.jpeg">
+      <img src="g2.jpeg">
+      <img src="g3.jpeg">
+      <img src="g4.jpeg">
+      <img src="g5.jpeg">
+      <img src="g6.jpeg">
+      <img src="g7.jpeg">
+      <img src="g8.jpeg">
+     
+      
+      <div class="click-hint">✨</div>
+    </div>
+  </section>
+
+  <!-- REVEAL SECTION -->
+  <section class="reveal" id="reveal">
+    <div class="reveal-content">
+      <h2>You’re Special ✨</h2>
+      <p>
+      Happy Birthday, Mahi! Here’s to this year and the next bringing you endless joy, big wins, and the most beautiful memories. 
+      Thank you for always being my bossing friend—life is way more entertaining with you calling the shots.
+      </p>
+      <button id="nextScene">Continue ➜</button>
+    </div>
+  </section>
+
+  <!-- FINAL SCENE -->
+  <section class="final" id="final">
+    <h2 class="final-text">HAPPY BIRTHDAY Once Again 🎂✨</h2>
+  </section>
+
+  <!-- MUSIC -->
+  <audio id="bgMusic" src="music.mpeg" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
